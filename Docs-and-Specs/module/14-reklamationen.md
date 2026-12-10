@@ -472,6 +472,8 @@ Alle Anforderungen gelten nur bei Freigabe des Moduls (B-2). Die Priorität bezi
 | RK-D23 | M | Nur CSS, kein SCSS (`*.scss` des Altmoduls entfallen), kein jQuery/Bootstrap-Modal; Dialogbreite über `MatDialogConfig` statt fester `950px`. | Specs 3.3, 2.3 Nr. 6 |
 | RK-D24 | S | Druck/Bericht: Hinweis auf serverseitige Berichtserstellung; falls der Server ein Dokument liefert, Anzeige/Download wie im Archiv (Modul 07). | D-1, RK-F12 |
 
+**Framework-Bausteine:** `@csb/ui/forms` (`csb-form`, `csb-select`, `csb-autocomplete`, `csb-number-field`, `csb-textarea`, `csb-date-field`), `@csb/ui/files` (`csb-file-field`, `FileService`), `@csb/ui/data` (`csb-responsive-table`), `@csb/ui/navigation` (`csb-stepper`), `@csb/ui/overlay` (`ConfirmDialogService`), `@csb/core` (`featureFlagGuard`, `unsavedChangesGuard`), `@csb/notifications`, `@csb/print`. Gilt nur bei Aufnahme des Moduls. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

@@ -282,6 +282,8 @@ Alle Keys müssen mit Name, Typ und Bedeutung erhalten bleiben (Specs 3.2).
 | K-D15 | M | Styles ausschließlich als `.css` (auch für die bisherige `search-matrix.component.scss`). Layout mit CSS Grid/Flexbox, kein Bootstrap (`col-md-*`, `pull-right`, `float-right`). | 3.3 |
 | K-D16 | M | Flags `showOverHangingRock`, `showMinOrderDate`, `fastSearchIsActive`, `showItemHostNo`, `hideBreadCrumbsInMatrix` werden aus `settings.json` gelesen (Typ boolean, Default `false` bei fehlendem Key). | 3.2, Abnahme 8 |
 
+**Framework-Bausteine:** `@csb/ui/navigation` (`csb-breadcrumb`), `@csb/ui/forms` (`csb-search-field`), `@csb/ui/data` (`csb-virtual-list`, `csb-list`, `csb-paginator`), `@csb/ui/feedback` (`csb-loading`, `csb-empty-state`, `csb-error-state`), `@csb/core` (`featureFlagGuard`), `@csb/notifications`. Katalogmodelle und Endpunkte bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

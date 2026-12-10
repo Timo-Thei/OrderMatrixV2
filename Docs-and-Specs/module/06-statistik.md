@@ -107,6 +107,8 @@ Vorschlag: Ein neues optionales Flag `showItemStatistics` (boolean, Default `fal
 | S-D09 | M | Toten Code nicht übernehmen: `StatisticGraph` (wird durch Typ `StatisticData[]` ersetzt), `ChartsModule`-Import im Matrixmodul. | Abschnitt 10 |
 | S-D10 | S | Unit-Tests: Service (URL-Aufbau, Normalisierung), Dialog (Laden, Leer, Fehler, Parameterwechsel), Tabellenalternative. | Specs 3.5 |
 
+**Framework-Bausteine:** `@csb/ui/overlay` (`DialogService`, `csb-dialog`), `@csb/ui/forms` (`csb-button-toggle-group`, `csb-select`), `@csb/ui/feedback` (`csb-loading`, `csb-empty-state`, `csb-error-state`), `@csb/ui/data` (Tabellenalternative über `csb-responsive-table`), `@csb/i18n`. Die Chart-Komponente ist im Framework noch nicht spezifiziert (Chart-Bibliothek offen, siehe [framework/04-ui.md](../framework/04-ui.md#7-offene-fragen)). Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

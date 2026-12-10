@@ -148,6 +148,8 @@ Keine eigenen Datenmodelle. Eingaben der `PrintComponent`:
 | D-D09 | M | Druckfarben über CSS-Custom-Properties; Hintergrundfarben nur mit `print-color-adjust: exact`, wo fachlich nötig (z. B. Status Bestellwert). | 3.3 |
 | D-D10 | K | Smartphone: Druck der Kartenansicht als lesbare Liste (gleiche CSS-Regeln, einspaltig). | M-15 |
 
+**Framework-Bausteine:** `@csb/print` (`print.css` mit `.no-print`/`.print-only`, `PrintService`, `csb-print-header`, `csb-print-button`). Druckinhalte und Kontextzeilen bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

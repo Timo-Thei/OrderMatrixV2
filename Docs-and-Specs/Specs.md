@@ -104,6 +104,14 @@ Der bestehende OrderMatrix-Webclient (Angular 4.4, Angular Material 2.0.0-beta.1
 - E2E-Tests für Login, Matrix-Erfassung, Warenkorb und Responsive-Ansichten.
 - Linting mit ESLint; Build muss im Azure-Pipeline-Template laufen.
 
+### 3.6 Framework `@csb`
+
+- Querschnittsfunktionen werden nicht in der App, sondern in einem **fachneutralen Framework** umgesetzt. Es entsteht in einem eigenen Repository und wird **paketweise über npm** eingebunden (privat auf npmjs.org, Scope `@csb`, Angular-CLI-Workspace mit ng-packagr, SemVer je Paket).
+- Pakete: `@csb/core` (Konfiguration, HTTP, Fehlerbehandlung, Storage, Feature-Flags, Wartungsmodus), `@csb/auth`, `@csb/i18n`, `@csb/notifications`, `@csb/ui` (CSS-Theme, Shell, Basiskomponenten), `@csb/pwa`, `@csb/print`, `@csb/testing` sowie `@csb/eslint-config` und `@csb/tsconfig`.
+- Fachliche Modelle, API-Clients, App-Konfigurationsschlüssel (z. B. `settings.json`-Flags) und Fachseiten bleiben in der App und werden über Erweiterungspunkte der Pakete eingehängt.
+- Die technischen Vorgaben aus Abschnitt 1 und 3 (Angular 22, nur CSS, Angular Material, Responsive, PWA) gelten auch für das Framework.
+- Spezifikation: [framework/README.md](./framework/README.md).
+
 ## 4. Funktionale Anforderungen
 
 Die Priorität ist wie folgt: **M** = Muss, **S** = Soll, **K** = Kann.
@@ -353,6 +361,7 @@ Die Oberfläche richtet sich nach den Breakpoints des Angular CDK (`BreakpointOb
 10. **Importfunktion:** Im Altsystem gibt es keine Importfunktion (`ImportState` ist nur das Speicherergebnis). Wird eine Importfunktion (z. B. Datei-Upload) neu benötigt?
 11. **Konfigurationsformat:** Neue Datei (z. B. `assets/config.json` mit Versionsfeld) neben `settings.json` oder neue Keys innerhalb von `settings.json`? Empfehlung: neue Datei mit Fallback auf `settings.json`.
 12. **OIDC/Keycloak – Backend:** Validiert die API Keycloak-Tokens direkt, oder wird ein Token-Austausch-Endpunkt bereitgestellt? Wie werden Benutzer und Mandant zugeordnet? Weitere OIDC-Fragen: [01-authentifizierung.md](./module/01-authentifizierung.md), Offene Fragen 8–14.
+13. **Framework `@csb`:** CI-System und Name des Framework-Repositorys, npm-Organisation `csb` (kostenpflichtiger Plan für private Pakete) und Zugriffsrechte. Details: [framework/00-repository-und-release.md](./framework/00-repository-und-release.md#7-offene-fragen).
 
 ## 11. Annahmen
 

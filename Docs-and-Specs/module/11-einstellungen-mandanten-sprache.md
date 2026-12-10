@@ -337,6 +337,8 @@ Keine Backend-API.
 
 6. **Deployment:** Ein Build, Kundenkonfiguration nur über Austausch von `assets/settings.json` bzw. `assets/config.json` und `assets/custom/*` (Footer). Der Service Worker cacht diese Dateien nicht dauerhaft (Strategie „freshness“).
 
+**Framework-Bausteine:** `@csb/core` (`ConfigService` mit Quellen, Adaptern und Schema, Konfigurations-Fehlerseite, `API_URL`, `FeatureFlagService`, `featureFlagGuard`), `@csb/ui` (`ThemeService` für Branding), `@csb/ui/layout` (`csb-language-menu`, `csb-section`), `@csb/ui/forms` (`csb-toggle`), `@csb/ui/display` (`csb-property-list`), `@csb/i18n` (`LanguageStore`, Startsprache, Locale), `@csb/pwa` (Manifest-Branding). Konfigurationsmodell, `settings.json`-Adapter und Flag-Liste bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

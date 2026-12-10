@@ -504,6 +504,8 @@ In beiden Varianten bleiben die fachlichen Endpunkte unverändert. Lizenzprüfun
 | Audience | Audience-Mapper für den API-Client (z. B. `ordermatrix-api`), falls Variante A |
 | Mandant | Mapper für Claim `ordermatrix_company` (Benutzer- oder Gruppenattribut), falls 7.1.7 Nr. 1 genutzt wird |
 
+**Framework-Bausteine:** `@csb/auth` (`AuthProvider` mit `LegacyAuthProvider`/`OidcAuthProvider`, `AuthStore`, `authGuard`, `authInterceptor`, `SessionTimerService`, `passwordValidators`), `@csb/core` (`StorageService`, `SESSION_CLEANUP`, `AppStatusService`, `legacyHashRedirect`), `@csb/ui/forms` (`csb-form`, `csb-text-field`, `csb-password-field`, `csb-select`), `@csb/ui/overlay` (`DialogService`), `@csb/ui/session` (`csb-session-timer`). Login-Maske, Endpunkt-Mapping und Fehlertexte bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

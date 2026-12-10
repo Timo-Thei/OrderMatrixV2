@@ -270,6 +270,8 @@ Alle Keys bleiben unverändert kompatibel (Specs 3.2, E-5).
 | W-D17 | M | Keine Bootstrap-/font-awesome-Klassen; reines CSS (`basket.component.css`), keine festen Höhen wie `76vh` für Textcontainer. | 3.3, RS-9 |
 | W-D18 | S | Smartphone: Karten-Ansicht (`mat-card` je Position) statt Tabelle. | W-5 |
 
+**Framework-Bausteine:** `@csb/ui/data` (`csb-responsive-table`), `@csb/ui/forms` (`csb-number-field` mit `stepper`), `@csb/ui/display` (`csb-amount`, `csb-quantity`), `@csb/ui/feedback` (`csb-alert`, `csb-empty-state`), `@csb/i18n` (`csbCurrency`), `@csb/notifications`, `@csb/print` (Scope-Druck). Warenkorb-Store und Bestellwertprüfung bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

@@ -252,6 +252,8 @@ Alle Requests laufen über `CSBHttpClientService` mit `Authorization: Bearer <to
 | R-D20 | M | Styles ausschließlich in `.css`-Dateien; keine Bootstrap-/Font-Awesome-Klassen; Icons über `mat-icon`. | 3.3 |
 | R-D21 | S | Adresswechsel im Header lädt eine geöffnete Dokumentliste neu. | N, R-2 |
 
+**Framework-Bausteine:** `@csb/ui/forms` (`csb-date-range`, `csb-select`), `@csb/ui/data` (`csb-responsive-table`, `csb-filter-bar`), `@csb/ui/files` (`FileService`, `csb-document-viewer`), `@csb/core` (`featureFlagGuard`), `@csb/notifications`. Archivmodelle und Endpunkte bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

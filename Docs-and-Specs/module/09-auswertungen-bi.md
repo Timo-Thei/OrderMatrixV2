@@ -155,6 +155,8 @@ Die Backend-API (`apiUrl`) wird von diesem Modul nicht genutzt.
 | I-D12 | M | `qmSettings` bleibt im Konfigurationsmodell mit Typ `{ costCenter: number; testInstructions: number[] }` erhalten. Die Verwendung ist im Modul Reklamationen (RK) spezifiziert. | E-5 |
 | I-D13 | M | Report- und BI-Requests werden nicht vom Service Worker abgefangen bzw. gecacht (`dataGroups` ohne externe Report-URL; Navigation zu externer URL außerhalb `scope`). | PWA-9 |
 
+**Framework-Bausteine:** `@csb/ui/navigation` (externe `NavItem`-Links), `@csb/ui/files` (`FileService` mit Popup-Blocker-Hinweis), `@csb/auth` (Token nur an `API_URL`, FW-AUTH-D10). Die Übergabe der Benutzerdaten an den Report bleibt in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

@@ -284,6 +284,8 @@ Das Modul bildet den Anwendungsrahmen: Header mit Logo, Hauptnavigation, Adress-
 | N-D16 | S | Header zeigt auf Smartphone nur Logo, Adresse (gekürzt), Badges und Menü-Schaltfläche; Sprache, Passwort, Logout im Benutzer-Menü/Drawer. | N-4, N-7 |
 | N-D17 | M | Fehler beim Laden von Adressliste/Benutzerkonfiguration werden als Snackbar gemeldet; leere Adressliste zeigt einen Hinweis. | T-3, N-F08 |
 
+**Framework-Bausteine:** `@csb/ui/layout` (`csb-shell`, `csb-nav-tiles`, `csb-footer`, `csb-language-menu`), `@csb/ui/navigation` (`NavItem`, `csb-nav-list`, `csb-bottom-nav`), `@csb/ui/overlay` (`csb-info-dialog`, `csb-select-dialog`), `@csb/ui/forms` (`csb-autocomplete`), `@csb/ui/feedback` (`csb-status-page`), `@csb/core` (`featureFlagGuard`, `maintenanceGuard`, `AppStatusService`, `UnsavedChangesService`, `legacyHashRedirect`). Adress-Store, Navigationseinträge und Endpunkte bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

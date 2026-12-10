@@ -183,6 +183,8 @@ Das Modul hat **keine eigenen Routen**. Header-Button und Panel erscheinen nur, 
 | P-D15 | M | Nur CSS-Dateien; Farben aus Material-Theme (keine festen RGB-Werte wie `rgb(182,0,20)`), keine festen Pixelhöhen für Textcontainer (RS-9). | 3.3 |
 | P-D16 | S | Tastaturbedienung: Liste mit Pfeiltasten navigierbar, Enter öffnet; Fokus kehrt nach Schließen des Dialogs zum Listeneintrag zurück. | 7 Barrierefreiheit |
 
+**Framework-Bausteine:** `@csb/ui/data` (`csb-list`), `@csb/ui/layout` (`csb-split-view`), `@csb/ui/display` (`csb-html-content`, `csb-status-chip`, `csbBadge`), `@csb/ui/files` (`FileService`, `csb-file-list`), `@csb/core` (`featureFlagGuard`), `@csb/notifications`. Mail-Store, Badge-Wert und Endpunkte bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

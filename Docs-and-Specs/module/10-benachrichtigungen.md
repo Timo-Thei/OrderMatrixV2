@@ -208,6 +208,8 @@ Nur Nr. 10 ist übersetzt; alle anderen Texte sind hart codiert auf Deutsch. Der
 | T-D11 | M | Barrierefreiheit: `politeness` `assertive` für Fehler, `polite` sonst (Live-Region von `MatSnackBar`). | 7 |
 | T-D12 | M | Reines CSS, keine Inline-Styles/Directive für Farben. | 3.3 |
 
+**Framework-Bausteine:** `@csb/notifications` (`NotificationService`, Warteschlange, `NotificationCenterStore`, `csb-notification-center`), `@csb/core` (`CsbHttpError`, `HttpErrorMapper`), `@csb/ui/feedback` (`csb-alert` für dauerhafte Hinweise). App-spezifische Fehlercodes und der Mail-Hinweis (T-D09) bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

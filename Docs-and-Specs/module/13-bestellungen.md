@@ -233,6 +233,8 @@ Alle Anforderungen gelten nur bei Freigabe des Moduls (B-1). Die Priorität bezi
 | BE-D14 | M | Styling ausschließlich mit CSS-Dateien der Komponenten (kein SCSS), Material-Theme-Variablen statt fester Farben (`lightgray`, `alternatingRow`). | Specs 3.3 |
 | BE-D15 | S | Barrierefreiheit: Tabellen-Semantik bzw. Listen mit Überschriften, fokussierbare Aktionen, Kontrast gemäß Theme. | Specs 9 (Accessibility) |
 
+**Framework-Bausteine:** `@csb/ui/data` (`csb-responsive-table`, `csb-filter-bar`), `@csb/ui/forms` (`csb-date-range`), `@csb/ui/display` (`csb-status-chip`, `csb-amount`), `@csb/ui/overlay` (`DialogService`), `@csb/core` (`featureFlagGuard`), `@csb/notifications`, `@csb/print`. Gilt nur bei Aufnahme des Moduls. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

@@ -419,6 +419,8 @@ Jeder Artikel belegt bis zu drei Zeilen ([divsmatrix.html L218–L414](../../app
 | M-D25 | M | Nur CSS (aus `matrix.component.css` übernehmen, SCSS-Dateien entfallen); Layout per CSS Grid mit `position: sticky` für Kopfzeile und Artikelspalte. | 3.3, RS-4 |
 | M-D26 | M | Unit-Tests: Mengenlogik, `GetChangedItems`-Äquivalent, Datumsfunktionen, `isSpecialPrice`, Paging-Berechnung, Speicher-Antwortzuordnung, Guards. | Specs 9.9 |
 
+**Framework-Bausteine:** `@csb/ui/data` (`csb-sticky-grid`), `@csb/ui/forms` (`csbNumericInput`, `csb-week-field`, `csb-select`), `@csb/ui/actions` (`csb-action-bar` für die Speichermodi), `@csb/ui/overlay` (`ConfirmDialogService`), `@csb/ui/display` (`csb-status-chip`), `@csb/ui/layout` (`csb-page`), `@csb/core` (`unsavedChangesGuard`, `UnsavedChangesService`), `@csb/i18n` (`csbDate`, Datum ohne Zeitzonenversatz), `@csb/notifications`, `@csb/print`. Matrixlogik, Berechnungen und Speicherergebnis-Auswertung bleiben in der App. Übersicht: [framework/README.md](../framework/README.md).
+
 ## 8. Responsive Verhalten
 
 | Element | Desktop (≥ 960 px) | Tablet (600–959 px) | Smartphone (< 600 px) |

@@ -42,3 +42,4 @@ Jede Moduldatei hat denselben Aufbau:
 - **Priorität:** M = Muss, S = Soll, K = Kann.
 - **Codebelege** verlinken relativ in den Altcode unter `src/app`.
 - **Konfiguration:** Alle Keys aus `assets/settings.json` bleiben kompatibel (siehe [Specs.md](../Specs.md), Abschnitt 3.2 und E-5).
+- **Framework-Bausteine:** Am Ende von Abschnitt 7 jedes Moduls stehen die genutzten Pakete des Frameworks `@csb` (siehe [framework/README.md](../framework/README.md) und [Specs.md](../Specs.md), Abschnitt 3.6). Querschnittsanforderungen werden dort als `FW-<Kürzel>-Dnn` verfeinert.
